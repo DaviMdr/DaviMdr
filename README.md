@@ -2,9 +2,9 @@
 
 # Olá, eu sou Davi Modro
 
-### Backend Developer • C# • .NET • Python
+### Desenvolvedor • RPA & Automações • C# • .NET • Python
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Backend+Developer;C%23+%7C+.NET;Always+Learning"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=RPA+e+Automa%C3%A7%C3%B5es;Desenvolvimento+de+Software;C%23+%7C+.NET+%7C+Python;Sempre+aprendendo"/>
 
 </div>
 
@@ -12,11 +12,11 @@
 
 # Sobre mim
 
-Desenvolvedor focado em Backend utilizando **C#** e **.NET**.
+Estudante de **Sistemas de Informação** e desenvolvedor, com experiência profissional em **RPA** e automação de processos.
 
-Tenho interesse em arquitetura de software, APIs REST, automação de processos e desenvolvimento de sistemas escaláveis.
+Trabalho com automação e otimização de processos, integração de sistemas e de APIs, e bots para WhatsApp. Na construção de software, uso **C#**, **.NET** e **Python**: aplicações desktop em Windows Forms, frontend em React e dados em PostgreSQL.
 
-Atualmente estou construindo projetos para consolidar conhecimentos em desenvolvimento backend e boas práticas de engenharia de software.
+Estudo **Machine Learning**, análise de dados e desenvolvimento de jogos.
 
 ---
 
@@ -26,9 +26,57 @@ Atualmente estou construindo projetos para consolidar conhecimentos em desenvolv
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,python,js,sql"/>
+<img src="https://skillicons.dev/icons?i=cs,py,js,ts"/>
+
+<img src="https://img.shields.io/badge/SQL-00599C?style=for-the-badge"/>
 
 </p>
+
+---
+
+## RPA e automações
+
+Experiência profissional com automação de processos, integração de sistemas e bots.
+
+<p>
+
+<img src="https://img.shields.io/badge/RPA-00599C?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o_de_Processos-2E8B57?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Integra%C3%A7%C3%A3o_de_Sistemas-512BD4?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Integra%C3%A7%C3%A3o_de_APIs-black?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Bots_para_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+
+</p>
+
+---
+
+## Desenvolvimento de software
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=dotnet,react,vite"/>
+
+<img src="https://img.shields.io/badge/Windows_Forms-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+
+</p>
+
+Aplicações desktop com **Windows Forms** e frontend com **React** e **Vite**.
+
+---
+
+## Banco de dados
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=postgres"/>
+
+</p>
+
+**PostgreSQL** e integração com bancos de dados via **SQL**.
 
 ---
 
@@ -38,6 +86,8 @@ Atualmente estou construindo projetos para consolidar conhecimentos em desenvolv
 
 <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode"/>
 
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+
 </p>
 
 ---
@@ -46,35 +96,11 @@ Atualmente estou construindo projetos para consolidar conhecimentos em desenvolv
 
 <p>
 
-<img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine_Learning-68217A?style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/Entity_Framework_Core-68217A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/An%C3%A1lise_de_Dados-00599C?style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/Clean_Architecture-2E8B57?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Design_Patterns-00599C?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/JWT-black?style=for-the-badge"/>
-
-</p>
-
----
-
-## Python
-
-<p>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
-
-<img src="https://img.shields.io/badge/RPA-Automation-blue?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/JSON-black?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Desenvolvimento_de_Jogos-2E8B57?style=for-the-badge"/>
 
 </p>
 
@@ -104,50 +130,20 @@ Automação desenvolvida em Python para envio automático de mensagens utilizand
 
 ## ✔ Conhecimentos
 
-- C#
-- Programação Orientada a Objetos
-- Python
-- Git
-- GitHub
-- SQL
-- JavaScript
-- JSON
+- **Linguagens:** C#, Python, JavaScript, TypeScript e SQL
+- **Desenvolvimento:** .NET, Windows Forms, React e Vite
+- **Banco de dados:** PostgreSQL e integração via SQL
+- **RPA e automações:** automação de processos, integração de sistemas, APIs e bots para WhatsApp
+- **Ferramentas:** Git, GitHub e Pandas
+- **Fundamentos:** Programação Orientada a Objetos
 
 ---
 
 ## Estudando
 
-- ASP.NET Core
-
-- Entity Framework Core
-
-- APIs REST
-
-- SQL Server
-
-- Docker
-
-- JWT
-
-- Dependency Injection
-
-- Clean Architecture
-
-- Design Patterns
-
----
-
-## Próximos passos
-
-- RabbitMQ
-
-- Redis
-
-- Azure
-
-- xUnit
-
-- Microsserviços
+- Machine Learning
+- Análise de Dados
+- Desenvolvimento de Jogos
 
 ---
 
