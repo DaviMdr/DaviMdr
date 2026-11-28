@@ -171,7 +171,7 @@ Automação desenvolvida em Python para envio automático de mensagens utilizand
 
 # Activity Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DaviMdr&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DaviMdr&theme=tokyo-night&hide_border=true"/>
 
 ---
 
